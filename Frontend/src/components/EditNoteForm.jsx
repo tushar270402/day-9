@@ -9,7 +9,7 @@ const EditNoteForm = (props) => {
 
     const submitEditNote = (e) => {
         e.preventDefault()
-        axios.put(`http://localhost:3000/api/notes/${props.selectedNotetoedit._id}`, {
+        axios.put(`https://my-notes-app-fjs0.onrender.com/api/notes/${props.selectedNotetoedit._id}`, {
             title: title,
             description: description
         })
